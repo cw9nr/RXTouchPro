@@ -1,5 +1,4 @@
 package com.rx.touch.ui;
-
 import android.content.Context;
 import android.graphics.*;
 import android.graphics.drawable.GradientDrawable;
@@ -11,16 +10,13 @@ public class KeymapNodeManager {
     private final Context context;
     private final WindowManager wm;
     private final List<View> nodes = new ArrayList<>();
-    private final Random random = new Random();
     private boolean isEdit = false;
-    private int scatter = 6;
 
     public KeymapNodeManager(Context c) {
         this.context = c;
         this.wm = (WindowManager) c.getSystemService(Context.WINDOW_SERVICE);
     }
 
-    public void setScatterRadius(int r) { this.scatter = r; }
     public void setEditMode(boolean e) { this.isEdit = e; }
 
     public void addTouchNode() {

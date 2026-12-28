@@ -1,5 +1,4 @@
 package com.rx.touch.ui;
-
 import android.content.*;
 import android.graphics.*;
 import android.graphics.drawable.GradientDrawable;
@@ -23,6 +22,7 @@ public class HudOverlayManager {
         this.prefs = c.getSharedPreferences("rx_hud", Context.MODE_PRIVATE);
         val = prefs.getInt(posture + "_" + weapon + "_" + scope, 12);
     }
+
     public void showHud() {
         if (hudBox != null) return;
         hudBox = new LinearLayout(context);

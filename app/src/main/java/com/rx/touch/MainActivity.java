@@ -1,5 +1,4 @@
 package com.rx.touch;
-
 import android.app.Activity;
 import android.content.Intent;
 import android.graphics.Color;
@@ -17,17 +16,13 @@ public class MainActivity extends Activity {
     @Override
     protected void onCreate(Bundle b) {
         super.onCreate(b);
-        LinearLayout r = new LinearLayout(this);
-        r.setOrientation(LinearLayout.VERTICAL);
-        r.setBackgroundColor(Color.parseColor("#0D1117"));
-        r.setPadding(45, 70, 45, 50);
+        LinearLayout r = new LinearLayout(this); r.setOrientation(LinearLayout.VERTICAL);
+        r.setBackgroundColor(Color.parseColor("#0D1117")); r.setPadding(45, 70, 45, 50);
 
-        TextView t = new TextView(this);
-        t.setText("RX TOUCH PRO\nMOHAMED WASMI | @cw9nr");
-        t.setTextColor(Color.CYAN); t.setTextSize(18f); t.setGravity(Gravity.CENTER);
-        r.addView(t);
-        status = new TextView(this); status.setTextSize(16f); status.setPadding(0, 30, 0, 20);
-        r.addView(status);
+        TextView t = new TextView(this); t.setText("RX TOUCH PRO\nMOHAMED WASMI | @cw9nr");
+        t.setTextColor(Color.CYAN); t.setTextSize(18f); t.setGravity(Gravity.CENTER); r.addView(t);
+
+        status = new TextView(this); status.setTextSize(16f); status.setPadding(0, 30, 0, 20); r.addView(status);
 
         Button b1 = btn("1. Grant Floating Overlay", "#1F2937");
         b1.setOnClickListener(v -> {
@@ -45,11 +40,9 @@ public class MainActivity extends Activity {
         });
         r.addView(b2);
 
-        TextView info = new TextView(this);
-        DisplayMetrics dm = getResources().getDisplayMetrics();
+        TextView info = new TextView(this); DisplayMetrics dm = getResources().getDisplayMetrics();
         info.setText("Model: " + Build.MODEL + " | Android " + Build.VERSION.RELEASE + " | " + dm.widthPixels + "x" + dm.heightPixels);
-        info.setTextColor(Color.GRAY); info.setPadding(0, 40, 0, 0);
-        r.addView(info);
+        info.setTextColor(Color.GRAY); info.setPadding(0, 40, 0, 0); r.addView(info);
         setContentView(r);
     }
 

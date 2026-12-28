@@ -1,5 +1,4 @@
 package com.rx.touch.ui;
-
 import android.content.Context;
 import android.graphics.*;
 import android.graphics.drawable.GradientDrawable;
